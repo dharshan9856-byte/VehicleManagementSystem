@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Vehicle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Add Vehicle</h2>
+
+    <form action="vehicle" method="post">
+        <input type="hidden" name="action" value="add">
+
+        <input type="text" name="vehicleNumber" placeholder="Vehicle Number">
+        <input type="text" name="ownerName" placeholder="Owner Name">
+        <input type="text" name="brandName" placeholder="Brand Name">
+        <input type="text" name="model" placeholder="Model">
+        <input type="text" name="insuranceType" placeholder="Insurance Type">
+        <input type="text" name="fuelType" placeholder="Fuel Type">
+
+        <button class="add-btn">Add Vehicle</button>
+    </form>
+</div>
+
+</body>
+</html>
